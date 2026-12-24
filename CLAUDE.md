@@ -12,3 +12,17 @@ When building websites in this repository, use these by default, without being a
 ## Setup
 
 Run `npm install` at the start of a new session to restore the packages.
+
+## Approved websites
+
+When the user says they like and approve a website, add the features that are
+unique to it to the list below, then commit the change. Do this without being
+asked, but only after they have clearly approved the site.
+
+- Record what made it distinctive: effects and the components behind them,
+  layout, colors, fonts, tone. Skip anything already covered above.
+- Keep each entry to a few lines, under the site's name and approval date.
+- Treat entries as ideas to draw on for later sites, not as requirements.
+- This repository may be public: leave out private or client details.
+
+_No approved websites yet._
