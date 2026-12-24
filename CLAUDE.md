@@ -8,6 +8,9 @@ When building websites in this repository, use these by default, without being a
   It is not a single npm package: copy individual components into the project,
   along with whatever they depend on. They need a React project, which has not
   been set up here yet, so set up React when building the first site.
+- **21st.dev** (https://21st.dev) for ready-made React UI sections such as heroes
+  and pricing tables. Use the `21st` MCP server in `.mcp.json` to find them.
+  Its API key must never be written into this repository.
 
 ## Setup
 
