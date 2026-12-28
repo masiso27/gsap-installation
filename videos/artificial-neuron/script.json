@@ -1,0 +1,19 @@
+{"voice":"af_heart","speed":0.96,"lead":0.5,"tail":2.6,"lines":[
+{"id":"bio","say":"This is a brain cell. It gathers signals from other cells, and when they add up to enough, it fires.","gap":0.45},
+{"id":"borrow","say":"A.I. borrowed that idea, and boiled it down to a little arithmetic.","cap":"AI borrowed that idea, and boiled it down to a little arithmetic.","gap":0.7},
+{"id":"meet","say":"Here is the artificial version. Numbers go in on the left, and one number comes out on the right.","gap":0.6},
+{"id":"inputs","say":"These are the inputs. They might be measurements, or the outputs of other neurons.","gap":0.5},
+{"id":"weights","say":"Each input has its own weight, which says how much that input matters, and in which direction.","gap":0.4},
+{"id":"signs","say":"Blue weights are positive. Gold weights are negative, so they flip the sign.","gap":0.7},
+{"id":"mult","say":"Step one: multiply. Each input is multiplied by its weight.","gap":0.5},
+{"id":"last","say":"Look at the last one. A negative times a negative is positive, so it pushes the total up.","gap":0.7},
+{"id":"add","say":"Step two: add. Together, the four results come to two point three eight.","cap":"Step two: add. Together, the four results come to 2.38.","gap":0.45},
+{"id":"bias","say":"Then comes the bias, a small nudge of its own. Add zero point one five, and the total is two point five three.","cap":"Then comes the bias, a small nudge of its own. Add 0.15, and the total is 2.53.","gap":0.7},
+{"id":"squash","say":"Step three: squash. The total could be any size, so it goes through a curve called the sigmoid.","gap":0.4},
+{"id":"curve","say":"Very negative totals land near zero. Very positive totals land near one.","gap":0.45},
+{"id":"land","say":"Ours lands high on the curve, at zero point nine two six. That is the output. This neuron is strongly on.","cap":"Ours lands high on the curve, at 0.926. That is the output. This neuron is strongly on.","gap":0.8},
+{"id":"train","say":"So who picks the weights? Nobody. The network learns them.","gap":0.35},
+{"id":"nudge","say":"It makes a guess, measures the error, and nudges every weight and the bias to shrink that error. Then it repeats, many times.","gap":0.8},
+{"id":"net","say":"One neuron can't do much. But connect millions of them in layers, and you get the networks behind modern A.I.","cap":"One neuron can't do much. But connect millions of them in layers, and you get the networks behind modern AI.","gap":0.5},
+{"id":"recipe","say":"Many now use simpler curves than the sigmoid, but the recipe is the same. Multiply, add, squash.","gap":0}
+]}
